@@ -1,15 +1,17 @@
-## Gradle
+### Maven ###
 
-  repositories {
-    maven {
-      url "https://lxgaming.github.io/repo/maven/"
-    }
-  }
+    <repository>
+        <id>LX_Gaming-Repo</id>
+        <url>https://lxgaming.github.io/repo/maven/</url>
+    </repository>
 
-  dependencies {
-    provided "io.github.lxgaming:bungeeplayer:1.2.0" //Do not compile this into your plugin!
-  }
+    <dependency>
+        <groupId>io.github.lxgaming</groupId>
+        <artifactId>bungeeplayer</artifactId>
+        <version>1.2.0</version>
+        <scope>provided</scope>
+    </dependency>
 
-## Usage
+### Usage ###
 
   BungeePlayer.getApi().getData();
