@@ -14,4 +14,4 @@
 
 ### Usage ###
 
-  BungeePlayer.getApi().getData();
+  BungeePlayer.getApi()
